@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Visual language shared with learn2slither-web */
+:root {
+  --paper: #fff;
+  --paper-2: #f6f8fa;
+  --paper-3: #e6eaef;
+  --ink: #1f2328;
+  --muted: #59636e;
+  --rule: #d1d9e0;
+  --accent: #0969da;
+  --board-bg: #f6f8fa;
+  --board-grid: #e4e8ec;
+  --board-body: #6aa7ff;
+  --board-head: #3b82f0;
+  --board-green: #1a7f37;
+  --board-red: #cf222e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d1117;
+    --paper-2: #161b22;
+    --paper-3: #21262d;
+    --ink: #e6edf3;
+    --muted: #8d96a0;
+    --rule: #30363d;
+    --accent: #4493f8;
+    --board-bg: #161b22;
+    --board-grid: #21262d;
+    --board-body: #58a6ff;
+    --board-head: #a5d6ff;
+    --board-green: #3fb950;
+    --board-red: #f85149;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-board-bg: var(--board-bg);
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
